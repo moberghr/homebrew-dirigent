@@ -1,8 +1,8 @@
 cask "work-desktop" do
   # The release workflow (release.yml, the desktop job on macOS) fills in the
   # version and sha256 and pushes this file to the tap as Casks/work-desktop.rb.
-  version "2.28.0"
-  sha256 "9dc7b173b9a5c056b0126f373288fc77d686dff9cb2383620dc547757ccbcbcc"
+  version "2.28.1"
+  sha256 "3f665a86b0518956185a8e42264bff169b80ce2caa147d49ac2552fac149de1f"
 
   url "https://github.com/moberghr/cli-work-tree-manager/releases/download/v#{version}/WorkDesktop-osx-Portable.zip"
   name "work"
