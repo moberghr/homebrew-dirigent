@@ -3,8 +3,8 @@ class Work < Formula
   homepage "https://github.com/moberghr/dirigent"
   # Points at the published npm tarball. After `npm publish`, update both the
   # version in the URL and the sha256 (see packaging/homebrew/README.md).
-  url "https://registry.npmjs.org/@moberg_hr/dirigent/-/dirigent-3.0.0.tgz"
-  sha256 "3e0b64a5bcaafae505cac6503adad724987126212350138f2c5efadb16be8214"
+  url "https://registry.npmjs.org/@moberg_hr/dirigent/-/dirigent-3.0.1.tgz"
+  sha256 "a0524dc022e7c1aaa1a35c7434e19e8e4c5afcf128c408f4515fbda38a7570fb"
   license "MIT"
 
   depends_on "node"
