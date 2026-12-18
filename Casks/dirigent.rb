@@ -1,8 +1,8 @@
 cask "dirigent" do
   # The release workflow (release.yml, the desktop job on macOS) fills in the
   # version and sha256 and pushes this file to the tap as Casks/dirigent.rb.
-  version "3.0.3"
-  sha256 "c0c7abf688c942f471473ca99020edc86640ca92a90f93d7153352226d8f74b6"
+  version "3.0.4"
+  sha256 "5ce51b1c880e410871e35959a83e6bfd417e1844b009c9af2038ca7139eeb10e"
 
   url "https://github.com/moberghr/dirigent/releases/download/v#{version}/WorkDesktop-osx-Portable.zip"
   name "Dirigent"
@@ -19,12 +19,12 @@ cask "dirigent" do
   depends_on arch: :arm64
   depends_on :macos
 
-  app "work.app"
+  app "Dirigent.app"
 
   # Not notarized yet (no Developer ID): without this, Gatekeeper refuses to
   # open the app Homebrew quarantined. Installing from this tap is the trust.
   postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/work.app"]
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Dirigent.app"]
   end
 
   uninstall quit: "hr.moberg.work-desktop"
