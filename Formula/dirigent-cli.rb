@@ -3,8 +3,8 @@ class DirigentCli < Formula
   homepage "https://github.com/moberghr/dirigent"
   # Points at the published npm tarball. After `npm publish`, update both the
   # version in the URL and the sha256 (see packaging/homebrew/README.md).
-  url "https://registry.npmjs.org/@moberg_hr/dirigent/-/dirigent-3.0.3.tgz"
-  sha256 "fbfc8e7954aaf05445c235d5babb20495379917233bd748969c88ee5a9c0861c"
+  url "https://registry.npmjs.org/@moberg_hr/dirigent/-/dirigent-3.0.4.tgz"
+  sha256 "6260dfe9011651d8b6c5ea22c0043d4b651cd76601686004b59761b7014f4ca5"
   license "MIT"
 
   depends_on "node"
