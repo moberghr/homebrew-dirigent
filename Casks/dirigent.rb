@@ -1,8 +1,8 @@
 cask "dirigent" do
   # The release workflow (release.yml, the desktop job on macOS) fills in the
   # version and sha256 and pushes this file to the tap as Casks/dirigent.rb.
-  version "3.0.4"
-  sha256 "5ce51b1c880e410871e35959a83e6bfd417e1844b009c9af2038ca7139eeb10e"
+  version "3.0.5"
+  sha256 "f190bcdebf642e83b6a2a7b20e1a9081e0c55b0c64337b14ec15fd90aad066d1"
 
   url "https://github.com/moberghr/dirigent/releases/download/v#{version}/WorkDesktop-osx-Portable.zip"
   name "Dirigent"
